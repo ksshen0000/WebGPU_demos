@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WebGPU SPH Water</title>
+<style>
+  body { margin: 0; overflow: hidden; background: #111; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #info {
+    position: absolute; top: 10px; left: 10px; color: #fff;
+    font-family: monospace; font-size: 14px; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+<div id="info">活跃粒子: <span id="active">0</span> / <span id="count">0</span> | FPS: <span id="fps">0</span></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
